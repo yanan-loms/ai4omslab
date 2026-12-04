@@ -1,0 +1,1 @@
+document.write('<p>From November 26 to 28, 2026, our group\'s research achievements were presented at the 28th China Hi-Tech Fair and received the Excellent Scientific Research Achievement Innovation Award.</p><p><img src="assets/news/2026-update/hi-tech-fair-certificate-clean.jpg" alt="" style="max-width:100%;"></p>');

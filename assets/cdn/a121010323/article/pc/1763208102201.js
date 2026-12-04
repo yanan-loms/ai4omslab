@@ -1,0 +1,1 @@
+document.write('<p>祝贺奥伟，志鹏和易鸣的文章被《Dalton Transactions》接收！</p><p><a href="https://doi.org/10.1039/d6dt02127a" target="_blank">Ambient-fabricated NIR-OLEDs based on a novel ytterbium complex: comparison of solution processing and vacuum thermal evaporation</a></p><p><img src="../assets/news/2026-update/dalton-card.jpg" alt="" style="max-width:100%;"></p>');

@@ -1,0 +1,1 @@
+document.write('<p>我们在氢键锚定的无金属阳离子TADF玻璃闪烁体与动态X射线成像方向的研究发表在《Advanced Functional Materials》</p><p><a href="https://doi.org/10.1002/adfm.79103" target="_blank">Hydrogen-Bond-Anchored Metal-Free Cationic TADF Glassy Scintillators for High-Resolution Dynamic X-Ray Imaging</a></p><p><img src="../assets/news/2026-update/afm-card.jpg" alt="" style="max-width:100%;"></p>');

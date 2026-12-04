@@ -1,0 +1,1 @@
+document.write('<p>On November 26, 2026, our group attended the award ceremony and received the 2025 Technology Invention Award of the Shenzhen Association for Artificial Intelligence.</p><p><img src="assets/news/2026-update/ai-association-plaque-2026.jpg" alt="" style="max-width:100%;"></p>');
