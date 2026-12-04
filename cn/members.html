@@ -1297,7 +1297,7 @@
                 text-decoration: underline;
             }
             .pages-ul {
-                display: flex;
+                display: none;
                 justify-content: center;
                 margin: 16px;
                 list-style: none;
@@ -1366,8 +1366,8 @@
                             },
                         ],
                         listClass: 'news-list',
-                        page: 13,
-                        i: (((new URLSearchParams(location.search).get('page') || 1) - 1) * 13) + 1,
+                        page: 10000,
+                        i: 1,
                         pagination: [{
                             paginationClass: 'pages-ul',
                             outerWindow: 2,
