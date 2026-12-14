@@ -1,6 +1,15 @@
 /* Canonical papers copied from publications.html. EN and CN lists are identical. */
 window.LOMS_PAPERS = [
   {
+    "num": 78,
+    "year": "2026",
+    "titleHtml": "Annealing programmed W-doped and Mo-doped indium oxide transparent electrodes for carrier selective infrared photodetectors",
+    "authorsHtml": "Yuanju Zhang, Yuanhong Gao, Syed Muhammad Kazim Abbas Naqvi, Kai Nie, Lintao Zeng, Yu Liu, Weiliang Bu, Hao Yan, <strong>Yanan Zhu</strong>, Hong Meng",
+    "venue": "Chemical Engineering Journal",
+    "link": "https://doi.org/10.1016/j.cej.2026.184322",
+    "preprint": false
+  },
+  {
     "num": 77,
     "year": "2026",
     "titleHtml": "Ambient-fabricated NIR-OLEDs based on a novel ytterbium complex: comparison of solution processing and vacuum thermal evaporation",
