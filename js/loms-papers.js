@@ -303,7 +303,7 @@ window.LOMS_PAPERS = [
     "titleHtml": "Theoretical investigation of benzodithiophene-based donor molecules in organic solar cells: from structural optimization to performance metrics",
     "authorsHtml": "Syed Muhammad Kazim Abbas Naqvi, Faheem Abbas, Sadaf Bibi, Muhammad Kamran Shehzad, Norah Alhokbany, <strong>Yanan Zhu</strong>, Hui Long, Roman B. Vasiliev, Zahid Nazir*, Shuai Chang*",
     "venue": "Royal Society of Chemistry Advances",
-    "link": "https://www.sciencedirect.com/org/science/article/pii/S2046206924026081",
+    "link": "https://doi.org/10.1039/d4ra04818k",
     "preprint": false
   },
   {
