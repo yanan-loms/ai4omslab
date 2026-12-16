@@ -126,6 +126,12 @@
                     <changefreq>Always</changefreq>
                 </url>
                         <url>
+                    <loc>https://yanan-loms.github.io/ai4omslab/cn/article_81025.html</loc>
+                    <priority>0.80</priority>
+                    <lastmod>2026-12-06</lastmod>
+                    <changefreq>Always</changefreq>
+                </url>
+            <url>
                     <loc>https://yanan-loms.github.io/ai4omslab/cn/article_81020.html</loc>
                     <priority>0.80</priority>
                     <lastmod>2026-11-28</lastmod>
